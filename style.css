@@ -1,0 +1,138 @@
+/* ============================================================
+   CARTE DE VISITE - style.css
+   Mode jour : crème et rose | Mode nuit : vieux rose (pas de noir)
+   ============================================================ */
+
+/* ----- Couleurs : mode jour ----- */
+:root {
+    --fond-creme: #fffaf0;
+    --beige-clair: #f5f5dc;
+    --rose-clair: #fce1e4;
+    --rose-fonce: #f8c2c7;
+    --marron-texte: #5e4433;
+    --accent: #c2185b;
+    --on-accent: #ffffff;      /* texte posé sur un fond accent */
+    --ombre: rgba(194, 24, 91, .12);
+}
+
+/* ----- Couleurs : mode nuit (vieux rose) ----- */
+body.dark-mode {
+    --fond-creme: #7a4d5a;
+    --beige-clair: #8c5d6a;
+    --rose-clair: #a06f7c;
+    --rose-fonce: #b8838f;
+    --marron-texte: #fff3f5;
+    --accent: #ffd0dc;
+    --on-accent: #5e3441;
+    --ombre: rgba(60, 20, 35, .3);
+}
+
+/* ----- Base ----- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--fond-creme);
+    color: var(--marron-texte);
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.6;
+    transition: background .3s, color .3s;
+}
+
+.theme-btn {
+    position: fixed; top: 14px; right: 14px; z-index: 20;
+    width: 38px; height: 38px;
+    border: none; border-radius: 50%;
+    background: var(--rose-clair);
+    font-size: 1.2rem; cursor: pointer;
+}
+
+.page { max-width: 760px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+section { margin-top: 2.4rem; scroll-margin-top: 70px; }
+h2 { font-size: 1.25rem; margin: 0 0 .9rem; border-left: 6px solid var(--accent); padding-left: .7rem; }
+
+/* ----- Carte d'en-tête ----- */
+.carte {
+    background: var(--beige-clair);
+    border: 2px solid var(--rose-clair);
+    border-radius: 28px;
+    padding: 2.2rem 1.6rem 1.6rem;
+    text-align: center;
+    box-shadow: 0 14px 40px var(--ombre);
+}
+.logo {
+    width: 78px; height: 78px; margin: 0 auto 1rem;
+    border: 3px solid var(--rose-fonce); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Pacifico', cursive; font-size: 1.8rem;
+    background: var(--rose-clair);
+}
+h1 { font-family: 'Pacifico', cursive; font-size: 2.4rem; margin: 0; font-weight: 400; }
+.titre { margin: .3rem 0 0; font-size: .78rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.accroche { margin: 1rem auto 1.2rem; max-width: 520px; font-size: .95rem; }
+
+/* ----- Boutons ----- */
+.liens { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; }
+.btn {
+    display: inline-flex; align-items: center; gap: .4rem;
+    padding: .65rem 1.1rem; border-radius: 12px;
+    font-weight: 800; font-size: .88rem; text-decoration: none;
+    border: 2px solid var(--accent); color: var(--accent);
+    transition: transform .2s, background .2s, color .2s;
+}
+.btn:hover { transform: translateY(-2px); background: var(--accent); color: var(--on-accent); }
+.btn.principal { background: var(--accent); color: var(--on-accent); box-shadow: 0 4px 14px var(--ombre); }
+
+/* ----- Menu d'ancres ----- */
+.ancres { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; margin-top: 1.4rem; }
+.ancres a {
+    text-decoration: none; color: var(--marron-texte);
+    background: var(--rose-clair); border: 1px solid var(--rose-fonce);
+    border-radius: 999px; padding: .25rem .85rem;
+    font-size: .8rem; font-weight: 700;
+}
+.ancres a:hover { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+
+/* ----- Cartes ----- */
+.card { background: var(--beige-clair); border: 2px solid var(--rose-clair); border-radius: 16px; padding: 1.1rem 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .9rem; }
+.card h3 { margin: 0 0 .4rem; font-size: 1rem; }
+.card p { margin: 0; font-size: .9rem; }
+.lien-accent { color: var(--accent); font-weight: 800; }
+
+.tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.tags span {
+    background: var(--rose-clair); border: 1px solid var(--rose-fonce);
+    border-radius: 999px; padding: .18rem .7rem;
+    font-size: .78rem; font-weight: 700;
+}
+
+/* ----- Projets ----- */
+.projet { text-decoration: none; color: inherit; border-left: 6px solid var(--accent); transition: transform .2s, border-color .2s; display: block; }
+.projet:hover { transform: translateY(-3px); border-color: var(--accent); }
+.projet small { color: var(--accent); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .68rem; }
+.projet.phare { grid-column: 1 / -1; background: var(--rose-clair); }
+
+/* ----- Portfolio ----- */
+.pf-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: .9rem; }
+.pf {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--fond-creme); border: 2px solid var(--rose-clair);
+    border-radius: 12px; padding: .7rem .9rem;
+    transition: transform .2s, border-color .2s;
+}
+.pf:hover { transform: translateY(-2px); border-color: var(--accent); }
+.pf b { display: block; font-size: .92rem; }
+.pf span { font-size: .8rem; opacity: .8; }
+
+/* ----- Divers ----- */
+.centre { text-align: center; margin-top: 1rem; }
+.contact { text-align: center; }
+.contact h2 { text-align: left; }
+.pied { margin-top: 2rem; text-align: center; font-size: .72rem; opacity: .7; }
+
+/* ----- Responsive ----- */
+@media (max-width: 520px) {
+    h1 { font-size: 2rem; }
+    .btn { flex: 1 1 40%; justify-content: center; }
+}
