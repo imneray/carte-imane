@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de visite</title>
+    <meta name="description" content="Imane, étudiante en BTS SIO SISR. Systèmes, réseaux et cybersécurité.">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">⏾</button>
+
+    <div class="page">
+
+        <header class="carte">
+            <div class="logo">I.M</div>
+            <h1>Imane</h1>
+            <p class="titre">Systèmes, Réseaux & Infrastructure</p>
+            <p class="accroche">Je conçois, déploie et sécurise des infrastructures systèmes et réseaux. À la recherche d'une alternance en administration systèmes et réseaux.</p>
+            <div class="liens">
+                <a class="btn principal" href="mailto:imane.massoundi@gmail.com">M'écrire</a>
+                <a class="btn" href="cv.pdf" download>Mon CV</a>
+                <a class="btn" href="#contact">Contact</a>
+            </div>
+            <nav class="ancres">
+                <a href="#apropos">À propos</a>
+                <a href="#competences">Compétences</a>
+                <a href="#projets">Projets</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#certifs">Certifications</a>
+            </nav>
+        </header>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <div class="card">
+                <p>Actuellement à la recherche d'une alternance en Administration Réseaux</p>
+            </div>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+            <div class="grid">
+                <div class="card"><h3>Systèmes</h3><div class="tags"><span>Windows Server 2022</span><span>Active Directory</span><span>GPO</span><span>Debian</span><span>Ubuntu Server</span><span>Proxmox</span></div></div>
+                <div class="card"><h3>Réseaux</h3><div class="tags"><span>VLAN</span><span>DHCP failover</span><span>DNS</span><span>VPN</span><span>SNMP</span><span>phpIPAM</span></div></div>
+                <div class="card"><h3>Sécurité</h3><div class="tags"><span>Stormshield</span><span>Wazuh</span><span>Proxy Squid</span><span>Sauvegardes Kopia</span></div></div>
+                <div class="card"><h3>Supervision &amp; parc</h3><div class="tags"><span>Zabbix</span><span>Prometheus</span><span>Loki / Grafana</span><span>GLPI</span><span>FOG</span><span>Ansible</span></div></div>
+            </div>
+        </section>
+
+        <section id="projets">
+            <h2>Projets</h2>
+            <div class="grid">
+                <a class="card projet phare" href="https://imneray.github.io/projet-iut">
+                    <small>Projet phare</small>
+                    <h3>Infrastructure sécurisée d'un IUT</h3>
+                    <p>Plan de projet, plan d'adressage en VLAN, Active Directory, pare-feu, supervision et politique de sécurité.</p>
+                </a>
+                <a class="card projet" href="https://imneray.github.io/projets">
+                    <small>Sécurité</small><h3>Supervision et détection</h3>
+                    <p>Déploiement de Wazuh (dont via GPO) et de Zabbix.</p>
+                </a>
+                <a class="card projet" href="https://imneray.github.io/projets">
+                    <small>Réseau</small><h3>Haute disponibilité</h3>
+                    <p>DHCP en failover et RAID 1 pour garantir la continuité de service.</p>
+                </a>
+                <a class="card projet" href="https://imneray.github.io/projets">
+                    <small>Systèmes</small><h3>Virtualisation et parc</h3>
+                    <p>Proxmox, déploiement de postes avec FOG, inventaire avec GLPI.</p>
+                </a>
+            </div>
+            <p class="centre"><a class="btn" href="https://imneray.github.io/projets">Toutes mes documentations →</a></p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfolio</h2>
+            <div class="card">
+                <p>Retrouve le détail de mes réalisations, mes documentations techniques et ma veille sur mon portfolio complet.</p>
+                <div class="grid pf-grid">
+                    <a class="pf" href="https://imneray.github.io/projet-iut"><b>Projet IUT</b><span>Infrastructure sécurisée</span></a>
+                    <a class="pf" href="https://imneray.github.io/projets"><b>Documentations</b><span>Procédures techniques en PDF</span></a>
+                    <a class="pf" href="https://imneray.github.io/competences"><b>Compétences</b><span>Mon référentiel</span></a>
+                    <a class="pf" href="https://imneray.github.io/stage"><b>Stage</b><span>Mon expérience en entreprise</span></a>
+                    <a class="pf" href="https://imneray.github.io/veille"><b>Veille</b><span>Veille informatique</span></a>
+                    <a class="pf" href="https://imneray.github.io/certifications"><b>Certifications</b><span>Microsoft, OpenClassrooms</span></a>
+                </div>
+                <p class="centre"><a class="btn principal" href="https://imneray.github.io/">Ouvrir mon portfolio</a></p>
+            </div>
+        </section>
+
+        <section id="certifs">
+            <h2>Certifications</h2>
+            <div class="card">
+                <div class="tags"><span>Microsoft Learn</span><span>OpenClassrooms</span></div>
+                <p style="margin-top:.6rem"><a class="lien-accent" href="https://imneray.github.io/certifications">Voir le détail de mes certifications →</a></p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Me contacter</h2>
+            <div class="liens">
+                <a class="btn principal" href="mailto:ton.email@exemple.fr">imane.massoundi@gmail.com</a>
+                <a class="btn" href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="btn" href="https://github.com/imneray" target="_blank" rel="noopener">GitHub</a>
+                <a class="btn" href="https://imneray.github.io/">Portfolio complet</a>
+            </div>
+        </section>
+
+        <p class="pied">Disponible pour une alternance pour la rentrée de 2027 </p>
+    </div>
+
+    <script>
+        // Mode nuit mémorisé
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            var saved = null;
+            try { saved = localStorage.getItem('theme'); } catch (e) {}
+            if (saved === 'dark') { document.body.classList.add('dark-mode'); btn.textContent = '☀︎︎'; }
+            btn.addEventListener('click', function () {
+                var dark = document.body.classList.toggle('dark-mode');
+                btn.textContent = dark ? '☀︎︎' : '⏾';
+                try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+            });
+        })();
+    </script>
+</body>
+</html>
